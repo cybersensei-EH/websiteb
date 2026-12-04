@@ -2827,7 +2827,7 @@ body {
 
 .wins-spotlight-grid {
   display: grid;
-  grid-template-columns: 1.15fr 0.95fr 0.9fr;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.75rem;
   margin-bottom: 1.15rem;
 }
@@ -3043,6 +3043,12 @@ body {
     grid-template-columns: 1fr 1fr;
   }
 
+  .wins-spotlight-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
   .wins-spotlight-grid {
     grid-template-columns: 1fr;
   }
