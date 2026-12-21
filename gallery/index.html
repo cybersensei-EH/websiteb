@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/styles.css?v=hn3-1">
+  <link rel="stylesheet" href="../css/styles.css?v=hn3-2">
 </head>
 <body class="page-gallery">
 
@@ -68,15 +68,24 @@
       </div>
     </section>
 
+    <section class="gallery-feature">
+      <div class="shell">
+        <figure class="gallery-feature-frame" data-reveal>
+          <video class="gallery-feature-video" autoplay muted loop playsinline preload="metadata" poster="../assets/gallery/hn3-crowd-pan.jpg" aria-label="Hacknight 3.0 players and crew outside the MMU Korea Lab">
+            <source src="../assets/gallery/hn3-crowd-pan.mp4" type="video/mp4">
+          </video>
+          <figcaption class="gallery-feature-caption">
+            <span class="mono">Latest · Hacknight 3.0</span>
+            <strong>The whole crowd, the morning after.</strong>
+            <span>MMU Korea Lab · 4 Dec 2026 · 7pm to 7am</span>
+          </figcaption>
+          <a href="../hacknights/#hacknight-3" class="gallery-feature-link">See the night →</a>
+        </figure>
+      </div>
+    </section>
+
     <section class="gallery-grid-section">
       <div class="shell gallery-masonry">
-
-        <figure class="gallery-item" data-reveal>
-          <div class="gallery-frame">
-            <img src="../assets/gallery/hn3-whole-team.jpg" alt="Hacknight 3.0 players and crew outside the MMU Korea Lab" loading="lazy">
-          </div>
-          <figcaption>Hacknight 3.0, the whole crowd</figcaption>
-        </figure>
 
         <figure class="gallery-item" data-reveal>
           <div class="gallery-frame">
@@ -356,6 +365,6 @@
   </footer>
 
   <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
-  <script src="../js/script.js?v=copy-1"></script>
+  <script src="../js/script.js?v=gallery-1"></script>
 </body>
 </html>
