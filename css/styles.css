@@ -3414,6 +3414,27 @@ body {
   max-width: 52ch;
 }
 
+.win-photo {
+  margin: 1rem 0 0;
+  max-width: 560px;
+}
+
+.win-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+
+.win-photo figcaption {
+  margin-top: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
 .win-team {
   margin-top: 0.85rem;
   font-family: var(--font-mono);
